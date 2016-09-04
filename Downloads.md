@@ -21,5 +21,6 @@ If any link is down report me!
 * Simple touch boost toggle
 * Disable CPU L2 cache PC during video sessions
 
-**Download CM-STABLE here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827314174)   
+**Download CM-STABLE   here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827314174)
+ 
 **Download MIUI-STABLE here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827314175)        
