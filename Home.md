@@ -3,8 +3,8 @@
 Before proceeding or doing anything take a look at the [disclaimer](https://github.com/GuneetAtwal/kenzo/wiki/Disclaimer) so that you get to know what possibly can happen.
 
 ## Installation & Compatibility
-This kernel is based on CM sources of Kiwi and will only be compatible with CM and cm based roms.
-I use anykernel method to avoid incompatibilty but this also means that you can't dirty flash this kernel over other kernel(s).
+This kernel is based on two sources offical CM sources and stock Xiaomi sources, so the compatibility of the kernel will be with the ROMs using these sources. This kernel is not comatible with MIUI based on **MM!!** so don't waste your time asking about it!
+
 ### How to install?
 * Wipe Cache in recovery
 * Flash zip file in recovery
