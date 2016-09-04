@@ -5,23 +5,21 @@ If any link is down report me!
 
 ***  
 
-## Release 2
-* New impulse , alucard , conservative & lionfish CPU governor
-* New BFQ, SIO , SIO+ , FIOPS , ZEN and tripndroid IO Schedulers (SIOPlus set to default)
-* System Wide Powerefficient Workques implemented
-* Asynchronous I/O latency to a solid-state disk greatly increased
-* Thermal Logs Fixed
-* Disabled Add Random
-* Optimised Console Framebuffer (70% boost)
-* Disabled Software CRC (305 boost)
-* Frandom Kernel driver
-* Fixed depleting entropy 
-* Tweaked Square Root algo (3x performance)
-* NOATIME & NODIRATIME by default
-* Added ARM64 CRC32 hw accelerated module (450% improvement)
-* tcp: make challenge acks less predictable (CVE-2016-5696)
-* Loads of log spam and debugging removed
-* Fixed various warnings in the source
+## Release 5
+* Upstreamed to latest linux stable 3.10.103
+* Merged latest CAF source branch 1.3.3_rb2.24
+* Removed power_efficient workqueues
+* Removed powersuspend 
+* Removed dyanamic fsync
+* Removed much bloatware and shit
+* Disabled SISVIPC as per the new instructions by Google
+* Patched interactive giving full control over it
+* New and updated alucard governor
+* Fixed and fixed darkness governor and reduced sampling rate
+* simple fsync toggle (enabled by default)
+* Simple thermal control parameters
+* Simple touch boost toggle
+* Disable CPU L2 cache PC during video sessions
 
-
-**Download here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827313244)        
+**Download CM-STABLE here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827314174)   
+**Download MIUI-STABLE here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827314175)        
